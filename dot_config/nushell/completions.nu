@@ -1,7 +1,7 @@
 let fish_completer = {|spans|
     let completions = (
       fish --command $"complete '--do-complete=($spans | str replace --all "'" "\\'" | str join ' ')'"
-      | from tsv --flexible --noheaders --no-infer
+      | from tsv --flexible --noheaders
       | rename value description
       | where {|row| not ($row.value | path exists) }
       | update value {|row|

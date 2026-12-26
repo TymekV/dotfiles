@@ -262,6 +262,9 @@ binds {
   XF86AudioPrev allow-when-locked=true { spawn "playerctl" "previous"; }
   XF86AudioNext allow-when-locked=true { spawn "playerctl" "next"; }
 
+  Mod+Comma allow-when-locked=true { spawn "playerctl" "previous"; }
+  Mod+Period allow-when-locked=true { spawn "playerctl" "next"; }
+
   // XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+10%"; }
   // XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "10%-"; }
   XF86MonBrightnessUp allow-when-locked=true { spawn "dms" "ipc" "call" "brightness" "increment" "5" ""; }
@@ -377,8 +380,8 @@ binds {
   Mod+Shift+Alt+Left { consume-or-expel-window-left; }
   Mod+Shift+Alt+Right { consume-or-expel-window-right; }
 
-  Mod+Comma  { consume-window-into-column; }
-  Mod+Period { expel-window-from-column; }
+  // Mod+Comma  { consume-window-into-column; }
+  // Mod+Period { expel-window-from-column; }
 
   Mod+R       { switch-preset-column-width; }
   Mod+Shift+R { switch-preset-window-height; }
