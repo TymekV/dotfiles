@@ -149,7 +149,7 @@ window-rule {
 }
 
 layer-rule {
-    match namespace="vicinae"
+    match namespace="^vicinae-zone$"
 
     background-effect {
         blur true
@@ -158,18 +158,18 @@ layer-rule {
     }
 
 
-    shadow {
-        on
-        // draw-behind-window true
-        softness 30
-        spread 5
-        offset x=0 y=5
-        color "#0006"
-    }
+    // shadow {
+    //     on
+    //     // draw-behind-window true
+    //     softness 40
+    //     spread 2
+    //     offset x=0 y=10
+    //     color "#00000064"
+    // }
 }
 
 window-rule {
-    match app-id="vicinae"
+    match app-id="^vicinae$"
 
     background-effect {
         blur true
