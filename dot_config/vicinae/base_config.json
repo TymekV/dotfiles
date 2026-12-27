@@ -19,7 +19,8 @@
   "launcher_window": {
     "opacity": 0.85,
     "client_side_decorations": {
-      "enabled": true
+      "enabled": true,
+      "shadow_size": 50
     },
     "layer_shell": {
       // Allows the windo to be on top of everything in Niri
