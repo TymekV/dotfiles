@@ -16,6 +16,8 @@ output "DP-4" {
     position x=3968 y=0
 }
 
-tablet {
-    map-to-output "DP-5"
+input {
+    tablet {
+        map-to-output "DP-5"
+    }
 }
